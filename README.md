@@ -99,8 +99,6 @@ Fine-tuning significantly improved the model's emotion classification performanc
 
 The final model achieved **92.8% accuracy on the test dataset**, demonstrating the effectiveness of LoRA-based fine-tuning for this classification task.
 
-```
-
 ## 📚 Key Learning Outcomes
 
 Through this individual project, I gained practical experience in:
@@ -115,13 +113,12 @@ Through this individual project, I gained practical experience in:
 - Analyzing model predictions and classification errors.
 - Saving trained LoRA adapters.
 
+---
 **👩‍💻 Author**
 
 **Aqsa Batool**
 
 Aspiring AI Engineer | Python | Data Analysis | Machine Learning | Deep Learning
-
----
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
